@@ -1,6 +1,6 @@
 <section id="top">
 <h1 style="text-align:center;" align="center">
-    How to install the required dependencies for Questionable in Dalamud
+    How to install required dependencies for Questionable in Dalamud
 </h1>
 <p style="text-align:center;" align="center">
     These plugins are essential for <b>Questionable</b> and must be installed in order to use the plugin.<br>
