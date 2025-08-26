@@ -2,7 +2,7 @@
     <h1 style="text-align:center;" align="center">How to install Questionable in Dalamud</h1>
     <p style="text-align:center;" align="center">
 This installation guide applies only to <b>Questionable</b>.<br>
-Instructions for installing other required plugins can be found in the project Wiki or in their respective repositories.
+Instructions for installing the required dependencies can be found <a href="https://github.com/PunishXIV/Questionable/wiki/Installation:-Required-Dependencies">here</a>.
     </p>
 </section>
 
