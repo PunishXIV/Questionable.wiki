@@ -5,7 +5,6 @@ All quest paths should have:
 * Sequence 0, containing an AcceptQuest step (and optional WalkTo step if navigation fails).
   * This sequence should have `AetheryteShortcut` set to the closest aetheryte, `Fly: true`, and `SkipConditions.AetheryteShortcutIf.InSameTerritory: true`. This helps when a quest is included in a preset list. I often forget this. Please fix.
 
-
 ## Example
 
 ```json
@@ -113,4 +112,36 @@ All quest paths should have:
     }
   ]
 }
+```
+
+## Quest Variables notes
+
+```
+1 QW: 0 1  0 0 0 0  -> QW: 1 17 0 0 0 2
+
+2 QW: 0 2 0 0 0 0   -> QW: 1 18 0 0 0 1
+2 QW: 0 3 0 0 0 0   -> QW: 1 19 0 0 0 1
+2 QW: 0 5 0 0 0 0   -> QW: 1 21 0 0 0 1
+
+3 QW: 0 4 0 0 0 0   -> QW: 1 20 0 0 0 8
+3 QW: 1 18 0 0 0 1  -> QW: 2 34 0 0 0 9
+3 QW: 1 19 0 0 0 1  -> QW: 2 35 0 0 0 9
+3 QW: 1 17 0 0 0 2  -> QW: 2 33 0 0 0 10
+
+4 QW: 1 21 0 0 0 1  -> QW: 2 37 0 0 0 5
+4 QW: 2 33 0 0 0 10 -> QW: 3 49 0 0 0 14
+
+5 QW: 1 20 0 0 0 8  -> QW: 2 36 0 0 0 40
+5 QW: 2 34 0 0 0 9  -> QW: 3 50 0 0 0 41
+
+6 QW: 2 35 0 0 0 9  -> QW: 3 51 0 0 0 25
+6 QW: 2 37 0 0 0 5  -> QW: 3 53 0 0 0 21
+
+7 QW: 2 36 0 0 0 40 -> QW: 3 52 0 0 0 168
+7 QW: 3 49 0 0 0 14 -> 
+7 QW: 3 51 0 0 0 25 -> 
+
+8 QW: 3 50 0 0 0 41 ->
+8 QW: 3 52 0 0 0 168
+8 QW: 3 53 0 0 0 21 -> 
 ```
