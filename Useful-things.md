@@ -1,5 +1,27 @@
 ## Splatoon scripts
 
+To add the QuestionableQuestQueue script to [Splatoon](https://github.com/PunishXIV/Splatoon):
+
+* Copy this url: https://github.com/PunishXIV/Splatoon/blob/main/SplatoonScripts/Generic/QuestionableQuestQueue.cs
+* Open Splatoon ingame with `/splatoon`
+* In the Scripts tab, click "Install from Clipboard"
+
+<img width="578" height="124" alt="image" src="https://github.com/user-attachments/assets/ae8802de-f4a3-4225-84e1-e7fa3c60fd09" />
+
+* Once the script has installed, click the SplatoonScriptsOfficial heading to expand it, then click Settings next to QuestionableQuestQueue
+
+<img width="788" height="113" alt="image" src="https://github.com/user-attachments/assets/4bfc8f26-53df-4459-bdc9-8fd3d90be1c3" />
+<img width="781" height="110" alt="image" src="https://github.com/user-attachments/assets/a6deb64c-9a42-4ce6-8af3-9fa58e39c3c6" />
+
+* Copy a text block from below, then go to Saved Configurations and click Paste from Clipboard. Rename the configuration from "Imported configuration" if desired.
+
+<img width="787" height="263" alt="image" src="https://github.com/user-attachments/assets/b4d13cdb-6490-41f1-af46-2d5323bc79b9" />
+
+* Then, in the script list above, select the imported configuration from the dropdown
+
+<img width="801" height="174" alt="image" src="https://github.com/user-attachments/assets/df711502-fad7-4e5f-af7b-ed8c472004b5" />
+
+
 ### Unlock DoH/DoL classes
 
 ```json
