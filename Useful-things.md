@@ -2,7 +2,7 @@
 
 To add the QuestionableQuestQueue script to [Splatoon](https://github.com/PunishXIV/Splatoon):
 
-* Copy this url: https://github.com/PunishXIV/Splatoon/blob/main/SplatoonScripts/Generic/QuestionableQuestQueue.cs
+* Copy this url:  https://raw.githubusercontent.com/PunishXIV/Splatoon/refs/heads/main/SplatoonScripts/Generic/QuestionableQuestQueue.cs
 * Open Splatoon ingame with `/splatoon`
 * In the Scripts tab, click "Install from Clipboard"
 
