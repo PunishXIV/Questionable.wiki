@@ -43,3 +43,13 @@ To add the QuestionableQuestQueue script to [Splatoon](https://github.com/Punish
     "Overrides": null
 }
 ```
+
+### Housing Zone Unlocks
+```json
+{
+    "TargetScriptName": "SplatoonScriptsOfficial.Generic@QuestionableQuestQueue",
+    "ConfigurationName": "Housing Unlock",
+    "Configuration": "G4cBICwK7AZtIdpbWvhAhVOXu7/vUG5L/VJeKoYH0wb6BhnLoKGk0HEbW7/tSJV6I3KDI1ghsSdaDnTd1nWhmQcPWSg2+UU1Sa/mKxAeHmlwjcs1V4NgIF8OKBqQt863aEvKVaV5pwEGLWhMNaZSuNqP8lyhnfZclmIA",
+    "Overrides": null
+}
+```
