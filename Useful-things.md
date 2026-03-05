@@ -38,3 +38,9 @@ To add the QuestionableQuestQueue script to [Splatoon](https://github.com/Punish
 ```json
 {    "TargetScriptName": "SplatoonScriptsOfficial.Generic@QuestionableQuestQueue",    "ConfigurationName": "Housing Unlock",    "Configuration": "G4cBICwK7AZtIdpbWvhAhVOXu7/vUG5L/VJeKoYH0wb6BhnLoKGk0HEbW7/tSJV6I3KDI1ghsSdaDnTd1nWhmQcPWSg2+UU1Sa/mKxAeHmlwjcs1V4NgIF8OKBqQt863aEvKVaV5pwEGLWhMNaZSuNqP8lyhnfZclmIA",    "Overrides": null}
 ```
+
+### ALL Class Unlocks
+**You must remove your STARTER CLASS 'So you want to be a?' and 'Way of the ' quests after you import this or it will get stuck**
+```json
+{"TargetScriptName":"SplatoonScriptsOfficial.Generic@QuestionableQuestQueue","ConfigurationName":"Class Unlocks","Configuration":"G7wKIKyKd4AR1N2pieOvFY5dsnS9Q7kt9Ut5qRgeTBvoG2Ssdn8zaCgpdNxoYerLH0Dg0JTnP54mXMSMl8jCb9QNWsBqdUwb6+4waqfbZEw7jOgektAV9Fhv0ysQcfFKXnA1Lv+m1SDKgvzJAU8f5K3zLWZHKTfvo0rrPQ+ZkcFiAyzOw3h3++OPkSVNPJ5FaSio5pEeBatZbNnbHgR+WMietUsb2fSgQJ4b6cGf36txC4d2NsYr2LSyDborxeG5OWS9A0zv3lBk93PbwxL11xvADDxHHvpUwk4Vr4/ngY/mvu4RXlIR750Ji9YZYxD2twi08/Ncoc9tqmUlVAw=","Overrides":null}
+```
