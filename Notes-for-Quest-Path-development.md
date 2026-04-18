@@ -10,7 +10,7 @@ All quest paths should have:
 ```json
 {
   "$schema": "https://qstxiv.github.io/schema/quest-v1.json",
-  "Author": "Theo,alydev",
+  "Author": ["Theo","alydev"],
   "QuestSequence": [
     {
       "Sequence": 0,
